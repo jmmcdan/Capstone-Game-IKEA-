@@ -11,7 +11,7 @@ public class CloseUI : MonoBehaviour
 
     void Update()
     {
-        if(Input.GetKeyDown(KeyCode.Return))
+        if(Input.GetKeyDown(KeyCode.LeftShift) || Input.GetKeyDown(KeyCode.Q))
         {
             Panel.gameObject.SetActive(false);
         }

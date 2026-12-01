@@ -12393,7 +12393,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: 10907, guid: 0000000000000000f000000000000000, type: 0}
+  m_Sprite: {fileID: 0}
   m_Type: 1
   m_PreserveAspect: 0
   m_FillCenter: 1
@@ -20668,6 +20668,7 @@ GameObject:
   - component: {fileID: 854019679}
   - component: {fileID: 854019680}
   - component: {fileID: 854019681}
+  - component: {fileID: 854019682}
   m_Layer: 0
   m_Name: Player
   m_TagString: Player
@@ -20825,6 +20826,19 @@ MonoBehaviour:
   playerMovement: {fileID: 854019680}
   playerRenderer: {fileID: 854019676}
   sweepDuration: 0.65
+--- !u!114 &854019682
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 854019674}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c5fad4d14aba4074b93f80995e2a9f6c, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  list: {fileID: 1541836614}
 --- !u!1 &878074088
 GameObject:
   m_ObjectHideFlags: 0
@@ -34887,6 +34901,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 1541836615}
+  - component: {fileID: 1541836616}
   m_Layer: 0
   m_Name: ShoppingList
   m_TagString: Untagged
@@ -34903,7 +34918,7 @@ Transform:
   m_GameObject: {fileID: 1541836614}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalPosition: {x: 177, y: 105, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
@@ -34911,6 +34926,19 @@ Transform:
   - {fileID: 1847377514}
   m_Father: {fileID: 182083569}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &1541836616
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1541836614}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9a19a9fb39118fc44abbe8dc2b4d670b, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  Panel: {fileID: 1541836614}
 --- !u!1 &1542480909
 GameObject:
   m_ObjectHideFlags: 0
@@ -40617,17 +40645,23 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: Gonna edit later
+  m_text: 'Chair
+
+    Lamp
+
+    Table
+
+    Pillow'
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
-  m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: 5302535af1044152a457ed104f1f4b91, type: 2}
+  m_sharedMaterial: {fileID: 2164040, guid: 5302535af1044152a457ed104f1f4b91, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
   m_fontColor32:
     serializedVersion: 2
-    rgba: 4294967295
-  m_fontColor: {r: 1, g: 1, b: 1, a: 1}
+    rgba: 4278190080
+  m_fontColor: {r: 0, g: 0, b: 0, a: 1}
   m_enableVertexGradient: 0
   m_colorMode: 3
   m_fontColorGradient:
@@ -43181,7 +43215,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: Press Enter to Start
+  m_text: Press Shift to Start
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 0161d805a3764c089bef00bfe00793f5, type: 2}
   m_sharedMaterial: {fileID: 2147374, guid: 0161d805a3764c089bef00bfe00793f5, type: 2}
@@ -43292,7 +43326,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: -25.6, y: 25.3}
+  m_AnchoredPosition: {x: -25.6, y: 43}
   m_SizeDelta: {x: 200, y: 50}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1961063669
@@ -43315,18 +43349,10 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: 'You''re about to move into your new dorm!
-
-    But it''s like really empty
-    :(
-
-    You''re decide to go to IKEA to buy some things, but be careful.
-
-    If
-    you can''t find everything and leave by closing at 9, you''ll regret it
-
-    Good
-    Luck!!'
+  m_text: "You're about to move into your new dorm!\nGo to IKEA to buy some things,
+    but be careful.\nIf you can't find everything and leave by closing at 9, you'll
+    regret it\n\nMove with WASD\nLook around with the mouse\nInteract wth E \nOpen
+    your list with Q"
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 2e498d1c8094910479dc3e1b768306a4, type: 2}
   m_sharedMaterial: {fileID: 2180264, guid: 2e498d1c8094910479dc3e1b768306a4, type: 2}
