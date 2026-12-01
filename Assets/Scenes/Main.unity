@@ -8956,6 +8956,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 345307893}
+  - component: {fileID: 345307894}
   m_Layer: 0
   m_Name: StartingPop-Up
   m_TagString: Untagged
@@ -8983,6 +8984,19 @@ Transform:
   - {fileID: 1961063668}
   m_Father: {fileID: 182083569}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &345307894
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 345307892}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9a19a9fb39118fc44abbe8dc2b4d670b, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  Panel: {fileID: 345307892}
 --- !u!1 &349756756
 GameObject:
   m_ObjectHideFlags: 0
@@ -25422,7 +25436,6 @@ GameObject:
   - component: {fileID: 1035125770}
   - component: {fileID: 1035125769}
   - component: {fileID: 1035125768}
-  - component: {fileID: 1035125771}
   m_Layer: 5
   m_Name: StartButton
   m_TagString: Untagged
@@ -25532,19 +25545,6 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1035125766}
   m_CullTransparentMesh: 1
---- !u!114 &1035125771
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1035125766}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 9a19a9fb39118fc44abbe8dc2b4d670b, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
-  button: {fileID: 1035125768}
 --- !u!1 &1038940905
 GameObject:
   m_ObjectHideFlags: 0
@@ -43181,7 +43181,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: Start Shopping
+  m_text: Press Enter to Start
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 0161d805a3764c089bef00bfe00793f5, type: 2}
   m_sharedMaterial: {fileID: 2147374, guid: 0161d805a3764c089bef00bfe00793f5, type: 2}
