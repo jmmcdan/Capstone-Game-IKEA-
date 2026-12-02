@@ -21120,12 +21120,12 @@ Transform:
   m_GameObject: {fileID: 854019674}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: 1.85, y: 1.58, z: -160.6}
+  m_LocalPosition: {x: 0.8924682, y: 0.0092099905, z: -158.54398}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
   - {fileID: 571971397}
-  m_Father: {fileID: 0}
+  m_Father: {fileID: 1911645449}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!54 &854019679
 Rigidbody:
@@ -21166,7 +21166,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: e40cc83094dd5174da01f64fb9f5702b, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  moveSpeed: 15
+  moveSpeed: 12
   sensitivity: 4
   cameraTransform: {fileID: 571971397}
 --- !u!114 &854019681
@@ -43047,6 +43047,11 @@ Transform:
   m_Children: []
   m_Father: {fileID: 1207704015}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!4 &1911645449 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 1541965205949622807, guid: bc9783ad06432344883280e5362521b3, type: 3}
+  m_PrefabInstance: {fileID: 361939087560097185}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1 &1913076997
 GameObject:
   m_ObjectHideFlags: 0
@@ -49239,7 +49244,10 @@ PrefabInstance:
     - {fileID: 4298692598647725198, guid: bc9783ad06432344883280e5362521b3, type: 3}
     - {fileID: 6214710440130485027, guid: bc9783ad06432344883280e5362521b3, type: 3}
     m_RemovedGameObjects: []
-    m_AddedGameObjects: []
+    m_AddedGameObjects:
+    - targetCorrespondingSourceObject: {fileID: 1541965205949622807, guid: bc9783ad06432344883280e5362521b3, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 854019678}
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: bc9783ad06432344883280e5362521b3, type: 3}
 --- !u!1660057539 &9223372036854775807
@@ -49248,7 +49256,6 @@ SceneRoots:
   m_Roots:
   - {fileID: 254410165}
   - {fileID: 361939087560097185}
-  - {fileID: 854019678}
   - {fileID: 767503097}
   - {fileID: 1839256235}
   - {fileID: 732651771}
