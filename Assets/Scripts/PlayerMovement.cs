@@ -3,7 +3,7 @@ using UnityEngine;
 public class PlayerMovement : MonoBehaviour
 {
     // Start is called before the first frame update
-    public float moveSpeed = 2f;
+    public float moveSpeed = 1.5f;
     private Rigidbody rb;
     float rotationX = 0f;
     float rotationY = 0f;
