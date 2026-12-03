@@ -30,6 +30,9 @@ public class PlayerFloorItemInteract : MonoBehaviour
                     cartList.AddToCart(item);
                 }
             }
+        } else if (active == true && hit.transform.CompareTag("Checkout") == true && Input.GetKeyDown(KeyCode.E) == true)
+        {
+            cartList.CheckOutTest();
         }
     }
 }
