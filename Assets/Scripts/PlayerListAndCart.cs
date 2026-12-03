@@ -12,6 +12,8 @@ public class PlayerListAndCart : MonoBehaviour
     public TextMeshProUGUI inCart;
     public TextMeshProUGUI onList;
 
+    public TextMeshProUGUI checkingOut;
+
     void Start()
     {
         string onListText = "";
@@ -21,6 +23,7 @@ public class PlayerListAndCart : MonoBehaviour
             onListText += "\n";
         }
         onList.text = onListText;
+        //string checkingOutText = "";
     }
 
     // Update is called once per frame
@@ -52,11 +55,17 @@ public class PlayerListAndCart : MonoBehaviour
     public bool CheckOutTest()
     {
         if (cart.Count < shoppingList.Count) {
-            Debug.Log("You did not get all of the items on your shopping list!");
+            //Debug.Log("You did not get all of the items on your shopping list!");
+            checkingOut.text = "You did not get all of the items on your shopping list!";
+            checkingOut.gameObject.SetActive(true);
+            Invoke(nameof(Pause), 2.0f);
             return false;
         } else if (cart.Count > shoppingList.Count)
         {
-            Debug.Log("You have more items in your cart than on your shopping list!");
+            //Debug.Log("You have more items in your cart than on your shopping list!");
+            checkingOut.text = "You have more items in your cart than on your shopping list!";
+            checkingOut.gameObject.SetActive(true);
+            Invoke(nameof(Pause), 2.0f);
             return false;
         } else
         {
@@ -70,12 +79,23 @@ public class PlayerListAndCart : MonoBehaviour
             {
                 if (!namesOfItemsInCart.Contains(listItem))
                 {
-                    Debug.Log("You have the wrong items in your cart!");
+                    //Debug.Log("You have the wrong items in your cart!");
+                    checkingOut.text = "You have the wrong items in your cart!";
+                    checkingOut.gameObject.SetActive(true);
+                    Invoke(nameof(Pause), 2.0f);
                     return false;
                 }
             }
         }
         Debug.Log("You found all of the items on your shopping list!");
+        checkingOut.text = "You found all of the items on your shopping list!";
+        checkingOut.gameObject.SetActive(true);
+        Invoke(nameof(Pause), 2.0f);
         return true;
+    }
+
+    void Pause()
+    {
+        checkingOut.gameObject.SetActive(false);
     }
 }
