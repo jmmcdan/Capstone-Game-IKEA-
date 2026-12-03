@@ -48,4 +48,34 @@ public class PlayerListAndCart : MonoBehaviour
         }
         inCart.text = inCartText;
     }
+
+    public bool CheckOutTest()
+    {
+        if (cart.Count < shoppingList.Count) {
+            Debug.Log("You did not get all of the items on your shopping list!");
+            return false;
+        } else if (cart.Count > shoppingList.Count)
+        {
+            Debug.Log("You have more items in your cart than on your shopping list!");
+            return false;
+        } else
+        {
+            List<string> namesOfItemsInCart = new List<string>();
+            foreach (MouseInteractableItem cartItem in cart)
+            {
+                namesOfItemsInCart.Add(cartItem.itemName);
+            }
+
+            foreach (string listItem in shoppingList)
+            {
+                if (!namesOfItemsInCart.Contains(listItem))
+                {
+                    Debug.Log("You have the wrong items in your cart!");
+                    return false;
+                }
+            }
+        }
+        Debug.Log("You found all of the items on your shopping list!");
+        return true;
+    }
 }
