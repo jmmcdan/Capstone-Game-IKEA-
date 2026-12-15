@@ -17,6 +17,7 @@ public class OpenShelfGUI : MonoBehaviour
     bool active = false;
     public static bool inView = false;
     public static bool isMoving = false;
+    public ShelfItems currentShelf;
 
     // Update is called once per frame
     private void Update()
@@ -32,6 +33,11 @@ public class OpenShelfGUI : MonoBehaviour
             {
                 if (hit.transform != null && inView == false && isMoving == false)
                 {
+                    currentShelf = hit.transform.GetComponentInParent<ShelfItems>();
+                    if (currentShelf != null)
+                    {
+                        currentShelf.EnableItems();
+                    }
                     originalCamCoords = Camera.main.transform.position;
                     originalCamRotation = Camera.main.transform.rotation;
                     StartCoroutine(TransitionToShelfView());
@@ -40,6 +46,11 @@ public class OpenShelfGUI : MonoBehaviour
         }
         if (inView == true && isMoving == false && Input.GetKeyDown(KeyCode.E))
         {
+            if (currentShelf != null)
+            {
+                currentShelf.DisableItems();
+            }
+            currentShelf = null;
             StartCoroutine(TransitionFromShelfView());
         }
     }
